@@ -279,9 +279,9 @@ for user, relevant_item in evaluation:
     for item in candidates:
 
         hybrid_scores[item] = (
-            0.20 * pop_scores[item]
-            + 0.40 * svd_scores[item]
-            + 0.40 * content_scores[item]
+            0.70 * pop_scores[item]
+            + 0.20 * svd_scores[item]
+            + 0.10 * content_scores[item]
         )
 
     # Ranking

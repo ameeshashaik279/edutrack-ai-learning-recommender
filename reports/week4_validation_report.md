@@ -59,3 +59,32 @@ These are engagement statistics, not direct model prediction errors.
 
 ## 8. Conclusion
 The hybrid evaluation pipeline, four-model comparison, and engagement analysis have been completed. Popularity achieved the highest mean NDCG@10 of 0.1207 among the evaluated models. The target of 0.55 has not yet been achieved. Further model improvements and validation are required before acceptance.
+
+## 9. Hybrid Weight Tuning and Final Test
+
+### Validation
+- Best popularity weight: 0.70
+- Best SVD weight: 0.20
+- Best content-based weight: 0.10
+- Validation NDCG@10: 0.6577
+- Evaluated validation users: 4
+
+### Final Held-out Test Results
+
+| Model | NDCG@10 |
+|---|---:|
+| Popularity | 0.1207 |
+| SVD | 0.0561 |
+| Content-Based | 0.1083 |
+| Tuned Hybrid | 0.1059 |
+
+- Final test users: 25
+- Tuned hybrid weights: 0.70 / 0.20 / 0.10
+- Best final test model: Popularity (0.1207)
+- Acceptance target: 0.55
+- Final status: Not achieved.
+
+### Interpretation
+The tuned hybrid model achieved 0.6577 NDCG@10 on validation, but this result was based on only four evaluable users. On the held-out test set of 25 users, tuned Hybrid achieved 0.1059, below the Popularity baseline of 0.1207. The validation result did not generalize to the final test set.
+
+The acceptance criterion of 0.55 remains unmet. More interaction data, improved relevance labels, and further model investigation are required. No claim of acceptance is made.
