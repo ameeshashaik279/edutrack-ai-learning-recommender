@@ -16,3 +16,6 @@ mlflow.db
 mlruns/
 mlflow.db
 *.pkl
+data/raw/README.backup.md
+data/raw/README.local-backup.md
+src/evaluate_hybrid_backup.py
