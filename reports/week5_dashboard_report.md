@@ -29,3 +29,11 @@ Build an interactive student learning recommendation dashboard.
 - Integrate personalized model.
 - Measure recommendation response time.
 - Perform dashboard testing.
+
+## Performance Measurements
+- CSV dataset loading time: 0.74 seconds.
+- Recommendation generation time: 0.002527 seconds.
+- Student tested: STU0001.
+- Recommendations generated: 5.
+- Measurement environment: Local Windows development environment.
+- Note: Full dashboard response time has not yet been measured.
