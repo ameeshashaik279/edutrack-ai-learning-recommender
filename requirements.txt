@@ -5,3 +5,6 @@ scikit-learn
 fastapi
 uvicorn
 streamlit
+
+pytest
+httpx
