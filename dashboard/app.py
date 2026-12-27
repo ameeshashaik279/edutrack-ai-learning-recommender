@@ -1,6 +1,10 @@
 ﻿
 from pathlib import Path
 
+import time
+
+
+
 import pandas as pd
 import streamlit as st
 
@@ -127,6 +131,7 @@ if page == "Student Recommendations":
 
     col1.metric("Student ID", selected_student)
     col2.metric("Interest", student_interest)
+    recommendation_start = time.perf_counter()
 
     student_interactions = interactions[
         interactions["student_id"] == selected_student
@@ -157,6 +162,8 @@ if page == "Student Recommendations":
     recommendation_data = recommendation_data[
         ~recommendation_data["course_id"].isin(completed_course_ids)
     ]
+    recommendation_seconds = time.perf_counter() - recommendation_start
+    st.metric("Recommendation Processing Time", f"{recommendation_seconds:.4f} seconds")
 
     if recommendation_data.empty:
         st.info("No new courses available for this student.")
