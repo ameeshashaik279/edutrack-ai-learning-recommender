@@ -1,0 +1,2 @@
+RMSE,MAE,Precision_at_10,Recall_at_10,Ranking_users,Training_interactions,Held_out_interactions,Known_test_interactions,Unseen_test_interactions
+1.0880462467708483,0.9267577114027545,0.0030303030303030303,0.030303030303030304,33,482,117,117,0
