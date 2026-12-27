@@ -1,0 +1,8 @@
+metric,baseline_value,description
+Total students,2000.0,Total students in P199 dataset
+14-day active students,395.0,Unique active students during observation period
+14-day interaction rate,19.75,Historical active student rate in percentage
+Total 14-day interactions,435.0,Interactions during observation period
+Popularity baseline NDCG@10,0.139,Previously measured offline recommendation baseline
+Subject-content NDCG@10,0.574,Previously measured offline content baseline
+Required A/B sample,2172.0,Proposed sample size for 80% power
